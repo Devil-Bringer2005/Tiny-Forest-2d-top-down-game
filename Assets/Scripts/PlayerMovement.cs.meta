@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f8280e37ed2630f4c98b1d0c7ffe03c3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - rb: {instanceID: 0}
+  - animator: {instanceID: 0}
+  - crosshair: {instanceID: 0}
+  - arrowPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
